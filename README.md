@@ -4,7 +4,8 @@
 
 This repo holds example App theme and frontpage module for use with
 [Bonfire 2](https://github.com/lonnieezell/Bonfire2), an admin panel for
-CodeIgniter 4 projects.
+CodeIgniter 4 projects. It showcases some possibilities of building sites with
+Bonfire 2 tools.
 
 Bonfire 2 only provides a full-blown Admin and Auth themes with related modules.
 
