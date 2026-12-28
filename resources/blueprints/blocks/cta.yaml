@@ -1,0 +1,19 @@
+title: Call to action
+icon: bullhorn
+fields:
+  - handle: heading
+    type: text
+    validate: required
+  - handle: text
+    type: textarea
+    rows: 2
+  - handle: label
+    type: text
+  - handle: url
+    type: text
+  - handle: style
+    type: select
+    options:
+      primary: Primary
+      success: Success
+      dark: Dark

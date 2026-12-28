@@ -1,0 +1,9 @@
+- entry: f4d67b26-c174-4fe0-b08c-f0d770138afc
+- url: /sitemap.xml
+  title: Sitemap
+- url: /feed/blog
+  title: Blog RSS
+- url: /blog/feed.xml
+  title: Blog feed route
+- url: https://lonnieezell.github.io/Bonfire2/content/
+  title: Content docs

@@ -1,0 +1,18 @@
+- url: /
+  title: Home
+- entry: f4d67b26-c174-4fe0-b08c-f0d770138afc
+  title: Content demo
+  children:
+    - entry: 7d082f91-5608-4f07-b99e-5ce9cbd7b4aa
+    - entry: e2ca1c42-3285-40ed-8eed-64e40832c7fc
+    - entry: 681421bb-ae8a-4d54-9627-c193a161dd5c
+    - entry: c92d718a-ee43-4fd4-935d-8ebd5d2f3131
+    - entry: d98232bf-6fbe-454a-9d35-efc60062d1b5
+    - entry: f5b40e04-ac18-4e9c-8f21-0e6ef0e86a75
+    - entry: bc0a331f-8a94-403d-b488-b55d94db1b49
+- url: /blog
+  title: Blog
+- url: /search
+  title: Search
+- url: https://lonnieezell.github.io/Bonfire2/content/
+  title: Content docs

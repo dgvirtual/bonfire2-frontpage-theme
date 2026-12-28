@@ -1,0 +1,15 @@
+title: Hero
+icon: star
+fields:
+  - handle: heading
+    type: text
+    validate: required|max_length[80]
+  - handle: lead
+    type: textarea
+    rows: 3
+  - handle: button_label
+    type: text
+  - handle: button_url
+    type: text
+  - handle: dark
+    type: toggle

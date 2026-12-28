@@ -1,4 +1,15 @@
 <div class="col-md-9">
+        <x-content-card id="content-demo" title="Content module demo">
+            <p class="card-text">Bonfire2 ships a file-first <strong>Content</strong> module: pages and posts are Markdown and YAML files in your repository, indexed for fast queries and editable in the admin.</p>
+            <p class="card-text">This site is a live demo of it. Every demo page explains the files and code behind the feature it shows and links to the matching documentation section.</p>
+            <div class="d-flex flex-wrap gap-2">
+                <x-button-link href="<?= site_url('content') ?>">Explore the Content demo</x-button-link>
+                <x-button-link href="<?= site_url('blog') ?>" color="secondary">Read the blog</x-button-link>
+                <x-button-link href="<?= site_url('search') ?>" color="secondary">Search</x-button-link>
+                <x-button-link href="https://lonnieezell.github.io/Bonfire2/content/" color="outline-dark">Content docs</x-button-link>
+            </div>
+        </x-content-card>
+
         <x-content-card id="welcome" title="Welcome to Bonfire2" subtitle="Admin panel and application skeleton for CodeIgniter4 framework">
         <p class="card-text">Bonfire is a robust application skeleton for CodeIgniter 4-based applications. It provides a number of helpful libraries to assist you in making better software for your clients, faster, while allowing you to focus on the new parts that matter to each specific application.</p>
         <p class="card-text">Currently, it includes the following features:</p>

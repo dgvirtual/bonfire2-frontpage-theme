@@ -1,0 +1,10 @@
+title: Demo pages
+structure: true
+max_depth: 3
+route: /{slug}
+template: content/page
+blueprints:
+  - page
+  - showcase
+taxonomies:
+  - tags

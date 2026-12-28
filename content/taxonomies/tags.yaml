@@ -1,0 +1,3 @@
+title: Tags
+route: /tags/{slug}
+template: content/tag

@@ -1,0 +1,5 @@
+title: Promos
+fragments: true
+blueprints:
+  - promo
+template: content/fragment

@@ -1,0 +1,10 @@
+title: Blog
+dated: true
+sort: published_at desc
+route: /blog/{slug}
+controller: App\Modules\Bonfire2Home\Controllers\ContentBlog::show
+blueprints:
+  - post
+taxonomies:
+  - tags
+cache: 60

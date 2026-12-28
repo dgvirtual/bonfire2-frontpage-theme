@@ -1,0 +1,37 @@
+title: Page
+seo:
+  title: seo_title
+  description: summary
+sections:
+  - title: Content
+    instructions: What the page shows.
+    fields:
+      - handle: title
+        type: text
+        validate: required|max_length[255]
+      - handle: slug
+        type: slug
+      - handle: summary
+        type: textarea
+        rows: 2
+        instructions: Shown under the title and used as the SEO description.
+      - handle: body
+        type: markdown
+        validate: required
+  - title: Details
+    columns: 2
+    fields:
+      - handle: seo_title
+        type: text
+        label: Title for search engines
+      - handle: docs_url
+        type: text
+        instructions: Documentation link shown under the page.
+      - handle: docs_label
+        type: text
+        instructions: Label for the documentation link.
+      - handle: tags
+        type: terms
+        taxonomy: tags
+      - handle: featured
+        type: toggle

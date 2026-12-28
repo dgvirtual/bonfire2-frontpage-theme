@@ -1,0 +1,7 @@
+name: Bonfire2 Content Demo
+tagline: A file-first content demo built on the Bonfire2 frontpage theme
+footer_text: 'Demo site for the Bonfire2 Content module. Edit content/globals/site.yaml or use Content -> Site in the admin.'
+contact_email: demo@lapas.info
+posts_per_page: 10
+maintenance: false
+launched: '2026-12-28'

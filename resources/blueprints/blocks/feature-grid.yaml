@@ -1,0 +1,23 @@
+title: Feature grid
+icon: th
+fields:
+  - handle: heading
+    type: text
+  - handle: columns
+    type: integer
+    min: 2
+    max: 4
+  - handle: items
+    type: list
+    min_items: 1
+    max_items: 6
+    fields:
+      - handle: title
+        type: text
+        validate: required
+      - handle: text
+        type: textarea
+        rows: 2
+      - handle: icon
+        type: text
+        instructions: Font Awesome class, such as fa-cube.

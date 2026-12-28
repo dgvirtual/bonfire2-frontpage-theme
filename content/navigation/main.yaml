@@ -1,0 +1,5 @@
+title: Main menu
+max_depth: 2
+collections:
+  - pages
+  - blog

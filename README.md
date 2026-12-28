@@ -22,6 +22,51 @@ purposes mostly. But my work might be useful for you as well.
 - Custom components demoing all the
   [view components](https://lonnieezell.github.io/Bonfire2/building_sites/components/)
   capabilities
+- A working demo of the
+  [Content module](https://lonnieezell.github.io/Bonfire2/content/): a structured
+  `pages` collection, a dated `blog`, a `promos` fragment collection, a `tags`
+  taxonomy with term pages, `site` globals, two navigation menus, block types,
+  a search page, feeds and a sitemap. Each demo page explains how it is built
+  and links to the matching documentation section.
+
+## Content demo
+
+The repository carries everything the demo needs, and `refresh-themes.sh`
+installs it:
+
+- `themes/App/content/` — page, blog, tag, search and fragment templates
+- `themes/App/_navbar.php`, `themes/App/_navigation.php` — header built from
+  `navigation('main')`; the footer menu and `site` globals are rendered in
+  `themes/App/master.php`
+- `themes/App/Components/callout.php` — `<x-callout>` used in Markdown
+- `app/Views/blocks/` — partials for the `hero`, `text`, `feature-grid`, `cta`
+  and built-in `fragment` blocks
+- `app/Modules/Bonfire2Home/Config/Routes.php` — `/blog`, `/search` and
+  `/blog/feed.xml`
+- `app/Modules/Bonfire2Home/Controllers/ContentBlog.php` — the blog controller
+  hand-off
+- `app/Config/Content.php` — `$autoRoute`, `$autoSeo`, `$sitemap` and
+  `$feedRoute` on
+- `content/` — collections, entries, taxonomies, terms, trees, globals,
+  navigation menus and `redirects.yaml`
+- `resources/blueprints/` — collection, taxonomy, globals and block blueprints
+
+After the files are in place (and after pulling the repository on a server), run:
+
+```bash
+php spark migrate --all
+php spark bonfire:permissions
+php spark content:reindex
+```
+
+The demo pages live under `/content`; other entry points are `/blog`,
+`/search`, `/tags/{slug}`, `/feed/blog`, `/blog/feed.xml` and `/sitemap.xml`.
+
+The repository is the source of truth for the demo content: edits saved in the
+admin on a server are overwritten by the next `refresh-themes.sh` unless they
+are copied back and committed.
+
+
 
 ## Installation
 

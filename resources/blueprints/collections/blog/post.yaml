@@ -1,0 +1,40 @@
+title: Post
+seo:
+  title: seo_title
+  description: summary
+sections:
+  - title: Content
+    fields:
+      - handle: title
+        type: text
+        validate: required|max_length[255]
+      - handle: slug
+        type: slug
+      - handle: summary
+        type: textarea
+        rows: 2
+        instructions: Shown in the blog list and used as the SEO description.
+      - handle: body
+        type: markdown
+        validate: required
+  - title: Details
+    columns: 2
+    fields:
+      - handle: seo_title
+        type: text
+        label: Title for search engines
+      - handle: docs_url
+        type: text
+        instructions: Documentation link shown under the post.
+      - handle: docs_label
+        type: text
+        instructions: Label for the documentation link.
+      - handle: tags
+        type: terms
+        taxonomy: tags
+      - handle: related
+        type: entries
+        collections: [pages, blog]
+        max_items: 3
+      - handle: featured
+        type: toggle

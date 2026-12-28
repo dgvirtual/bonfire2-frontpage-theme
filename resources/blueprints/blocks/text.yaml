@@ -1,0 +1,8 @@
+title: Text section
+icon: align-left
+fields:
+  - handle: heading
+    type: text
+  - handle: text
+    type: markdown
+    validate: required

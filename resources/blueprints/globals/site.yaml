@@ -1,0 +1,19 @@
+title: Site
+fields:
+  - handle: name
+    type: text
+  - handle: tagline
+    type: text
+  - handle: footer_text
+    type: textarea
+    rows: 2
+  - handle: contact_email
+    type: text
+  - handle: posts_per_page
+    type: integer
+    min: 1
+    max: 50
+  - handle: maintenance
+    type: toggle
+  - handle: launched
+    type: date
