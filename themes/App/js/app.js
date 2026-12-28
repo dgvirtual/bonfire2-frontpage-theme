@@ -24,9 +24,10 @@ function contributorsData() {
     }
 };
 
-// Highlight the active nav link based on the section in view
+// Highlight the active in-page anchor link based on the section in view.
+// Only hash links are handled here; real navigation links must navigate.
 document.addEventListener('DOMContentLoaded', function() {
-    const navLinks = document.querySelectorAll('.nav-link');
+    const navLinks = document.querySelectorAll('.nav-link[href^="#"]');
     const sections = document.querySelectorAll('.card[id]'); // Only select sections with an id
 
     const observerOptions = {
@@ -53,14 +54,14 @@ document.addEventListener('DOMContentLoaded', function() {
 
     navLinks.forEach(link => {
         link.addEventListener('click', function(event) {
-            // Allow default behavior for the login link
-            if (this.getAttribute('href').includes('login')) {
+            const targetId = this.getAttribute('href').slice(1);
+            const targetElement = targetId ? document.getElementById(targetId) : null;
+
+            if (!targetElement) {
                 return;
             }
 
             event.preventDefault();
-            const targetId = this.getAttribute('href').substring(1);
-            const targetElement = document.getElementById(targetId);
             const offsetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - 70; // Adjust this value based on your navbar height
 
             window.scrollTo({

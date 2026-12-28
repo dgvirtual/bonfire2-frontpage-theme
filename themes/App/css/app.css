@@ -47,3 +47,12 @@
     color: #fff; /* Active text color */
     background-color:rgba(221, 74, 20, 0.51); /* Active background color */
 }
+/* Keep the Bonfire consent popup clear of the sticky navbar menu. */
+#consent-popup {
+    top: auto !important;
+    bottom: 20px !important;
+    right: 20px !important;
+    max-width: calc(100vw - 40px);
+    max-height: calc(100vh - 120px);
+    overflow-y: auto;
+}
