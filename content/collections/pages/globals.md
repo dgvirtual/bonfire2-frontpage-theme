@@ -12,9 +12,9 @@ Globals are site-wide values that are not entries. They live in `content/globals
 
 ## Where the demo uses them
 
-- `themes/App/_navbar.php` reads `globals('site')->field('name')` for the site name.
 - `themes/App/master.php` renders `globals('site')->field('footer_text')` in the footer.
 - The `/blog` route reads `globals('site')->field('posts_per_page', 10)` to pass the number of posts per page to `paginate()`.
+- The `name` value is available to any template; the demo header shows only the logo and navigation.
 
 Values are cast by the type in the blueprint: an `integer` comes back as an `int`, a `toggle` as a `bool`, and a `date` as text. A missing or empty value returns the default you pass to `field()`.
 

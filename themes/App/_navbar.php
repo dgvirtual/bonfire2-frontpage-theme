@@ -1,22 +1,8 @@
-<?php
-$siteName = null;
-
-if (function_exists('globals')) {
-    try {
-        $siteName = globals('site')->field('name');
-    } catch (Throwable) {
-        // The globals set is missing or invalid.
-    }
-}
-?>
 <!-- Navbar built from the main navigation menu -->
 <nav class="navbar sticky-top navbar-expand-lg bg-body-tertiary">
     <div class="container-fluid">
         <a class="navbar-brand d-flex align-items-center" href="<?= site_url('/') ?>">
-            <img src="<?= base_url('bonfire2_for_ci4.svg') ?>" height="64" alt="<?= esc($siteName ?? 'Bonfire2', 'attr') ?>">
-            <?php if ($siteName !== null && $siteName !== '') : ?>
-                <span class="ms-2 fw-semibold"><?= esc($siteName) ?></span>
-            <?php endif ?>
+            <img src="<?= base_url('bonfire2_for_ci4.svg') ?>" height="64" alt="Bonfire2">
         </a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
