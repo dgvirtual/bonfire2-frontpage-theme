@@ -10,7 +10,7 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <?= $this->include('_navigation') ?>
-            <ul class="navbar-nav mb-2 mb-lg-0">
+            <ul class="navbar-nav mb-2 mb-lg-0 ms-2">
                 <li class="nav-item">
                     <a class="nav-link px-2" href="<?= route_to('login') ?>">
                         <i class="fas fa-sign-in-alt"></i> Login

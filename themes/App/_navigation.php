@@ -9,7 +9,7 @@
  */
 
 $handle   = $handle ?? 'main';
-$class    = $class ?? 'navbar-nav nav-pills ms-auto mb-2 mb-lg-0';
+$class    = $class ?? 'navbar-nav nav-pills gap-2 ms-auto mb-2 mb-lg-0';
 $dropdown = $dropdown ?? true;
 
 $items = [];
